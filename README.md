@@ -12,7 +12,7 @@
   </a>
 </p>
 
-<img src="/res/file_0000000056a8820aa8bb5371eb0d41a4.png" width="180"/>
+<img src="/res/LiteDuck_blocky.png" width="180"/>
 
 <h2 align="center">
 LiteDuck1986
