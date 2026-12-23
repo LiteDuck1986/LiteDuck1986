@@ -21,7 +21,7 @@ LiteDuck1986
   <a href="https://www.youtube.com/@LiteDuck1986">
     <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" alt="YouTube Channel"/>
   </a>
-  <a href="https://liteduck1986.itch.io/">
+  <a href="https://liteduck.itch.io/">
     <img src="https://img.shields.io/badge/itch.io-FA5C5C.svg?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io Games"/>
   </a>
 </p>
